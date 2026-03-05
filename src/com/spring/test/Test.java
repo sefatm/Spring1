@@ -5,6 +5,7 @@
  */
 package com.spring.test;
 
+import com.spring.model.Address;
 import com.spring.model.Employee;
 import org.springframework.context.ApplicationContext;
 import org.springframework.context.support.ClassPathXmlApplicationContext;
@@ -17,7 +18,6 @@ public class Test {
         
         ApplicationContext context = new ClassPathXmlApplicationContext("applicationContext.xml");
         Employee e = (Employee) context.getBean("e");
-        e.showEmployee();
-        
+        e.showEmployee();  
     }
 }
