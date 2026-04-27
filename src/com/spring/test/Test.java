@@ -17,7 +17,7 @@ public class Test {
     public static void main(String[] args) {
         
         ApplicationContext context = new ClassPathXmlApplicationContext("applicationContext.xml");
-        Employee e = (Employee) context.getBean("e");
-        e.showEmployee();  
+        Employee ee = (Employee) context.getBean("e");
+        ee.showEmployee();  
     }
 }

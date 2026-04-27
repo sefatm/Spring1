@@ -13,7 +13,7 @@
         <constructor-arg>
             <value>Sefat</value>
         </constructor-arg>
-        <constructor-arg ref="addr"></constructor-arg>
+        <constructor-arg name="addr" ref="addr"></constructor-arg>
         <constructor-arg>
             <list>
                 <ref bean="addr1"/>
@@ -36,9 +36,15 @@
         <constructor-arg value="Bangladesh"/>
     </bean>
 
-    <!--<bean id="e" class="com.spring.model.Employee">
+    <!--<bean id="e1" class="com.spring.model.Employee">
         <property name="id" value="101"/>
         <property name="name" value="Rahim"/>
         <property name="addr" ref="addr"/>
+        <property>
+        <list>
+                <ref bean="addr1"/>
+                <ref bean="addr2"/>
+            </list>
+            </property>
     </bean>-->
 </beans>
